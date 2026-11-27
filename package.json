@@ -1,0 +1,24 @@
+{
+  "name": "aeat-compliance-calendar-verifier",
+  "version": "0.1.0",
+  "description": "Checks a Markdown compliance calendar of Spanish tax deadlines against AEAT's official Calendario del contribuyente.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luis Abellán",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abellanlabs/aeat-compliance-calendar-verifier.git"
+  },
+  "bin": {
+    "aeat-compliance-calendar-verifier": "src/cli.mjs"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "verify": "node src/cli.mjs"
+  },
+  "keywords": ["aeat", "spain", "tax", "compliance", "nodejs"]
+}
